@@ -114,17 +114,50 @@ function MenuCustomizeSheetBody({
       role="dialog"
       aria-modal="true"
       aria-label={item.name}
-      className="fixed inset-0 z-[9998] flex items-end justify-center sm:items-center"
+      style={{
+        position: "fixed",
+        top: 0,
+        right: 0,
+        bottom: 0,
+        left: 0,
+        zIndex: 9998,
+        display: "flex",
+        justifyContent: "center",
+      }}
+      className="items-end sm:items-center"
     >
-      {/* Solid translucent scrim without backdrop-filter to avoid Android WebView compositing bugs */}
+      {/* Solid translucent scrim without backdrop-filter (compatible with all Android WebViews) */}
       <div
         onClick={onClose}
-        className="miedower-sheet-backdrop fixed inset-0 z-[9998] bg-black/60"
+        style={{
+          position: "fixed",
+          top: 0,
+          right: 0,
+          bottom: 0,
+          left: 0,
+          zIndex: 9998,
+          backgroundColor: "rgba(0, 0, 0, 0.6)",
+        }}
+        className="miedower-sheet-backdrop"
       />
 
       {/* Bottom Sheet Panel */}
       <div
-        className="miedower-sheet-panel relative z-[9999] w-full max-w-md bg-white rounded-t-3xl sm:rounded-3xl flex flex-col overflow-hidden shadow-2xl"
+        style={{
+          position: "relative",
+          zIndex: 9999,
+          width: "100%",
+          maxWidth: "28rem",
+          maxHeight: "88vh",
+          display: "flex",
+          flexDirection: "column",
+          backgroundColor: "#ffffff",
+          overflow: "hidden",
+          opacity: 1,
+          visibility: "visible",
+          transform: "none",
+        }}
+        className="miedower-sheet-panel rounded-t-3xl sm:rounded-3xl shadow-2xl"
       >
         {/* Drag handle indicator for mobile */}
         <div className="absolute top-2.5 inset-x-0 flex justify-center pointer-events-none z-10 sm:hidden">
@@ -132,7 +165,10 @@ function MenuCustomizeSheetBody({
         </div>
 
         {/* Header Image */}
-        <div className="relative h-48 w-full bg-zinc-100 shrink-0">
+        <div
+          style={{ flexShrink: 0, height: "192px", position: "relative" }}
+          className="w-full bg-zinc-100"
+        >
           {item.image_url ? (
             <img
               src={item.image_url}
@@ -148,6 +184,7 @@ function MenuCustomizeSheetBody({
             type="button"
             onClick={onClose}
             aria-label="Tutup"
+            style={{ zIndex: 20 }}
             className="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-white/95 text-zinc-800 shadow-md flex items-center justify-center hover:bg-white transition"
           >
             <X className="w-5 h-5" />
@@ -160,7 +197,15 @@ function MenuCustomizeSheetBody({
         </div>
 
         {/* Scrollable Body */}
-        <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain px-5 py-4 space-y-5">
+        <div
+          style={{
+            flex: "1 1 0%",
+            minHeight: 0,
+            overflowY: "auto",
+            WebkitOverflowScrolling: "touch",
+          }}
+          className="overscroll-contain px-5 py-4 space-y-5"
+        >
           <div>
             <div className="flex items-start justify-between gap-3">
               <h2 className="text-lg font-extrabold text-zinc-900">
@@ -301,7 +346,10 @@ function MenuCustomizeSheetBody({
         </div>
 
         {/* Sticky Footer */}
-        <div className="border-t border-zinc-100 bg-white px-5 pt-3.5 pb-[max(1rem,env(safe-area-inset-bottom))] flex items-center gap-3 shrink-0">
+        <div
+          style={{ flexShrink: 0, backgroundColor: "#ffffff" }}
+          className="border-t border-zinc-100 px-5 pt-3.5 pb-[max(1rem,env(safe-area-inset-bottom))] flex items-center gap-3"
+        >
           <div className="flex items-center gap-2 bg-zinc-100 rounded-xl p-1">
             <button
               type="button"

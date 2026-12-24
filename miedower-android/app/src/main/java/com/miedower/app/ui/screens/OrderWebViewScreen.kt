@@ -254,8 +254,9 @@ fun OrderWebViewScreen(
 
                             override fun onPageFinished(view: WebView?, url: String?) {
                                 isLoading = false
-                                // Compatibility fix for Android WebView backdrop-filter + transform compositing bugs
-                                // Keeps modal detail panel above the scrim, properly sized to viewport, and scrollable.
+                                // Compatibility guard for older Android WebView builds:
+                                // Disables backdrop-filter blur occlusion and ensures legacy z-50 modals stay visible & scrollable.
+                                // Does NOT interfere with the portal-based [role="dialog"] MenuCustomizeSheet.
                                 view?.evaluateJavascript(
                                     """
                                     (function() {
@@ -264,10 +265,9 @@ fun OrderWebViewScreen(
                                         style.id = 'miedower-webview-modal-fix';
                                         style.textContent = [
                                           '[class*="backdrop-blur"] { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }',
-                                          '.fixed.inset-0.z-50 { z-index: 9995 !important; display: flex !important; align-items: flex-end !important; justify-content: center !important; }',
-                                          '.fixed.inset-0.z-50 > .fixed.inset-0 { background-color: rgba(0,0,0,0.58) !important; z-index: 9990 !important; opacity: 1 !important; }',
-                                          '.fixed.inset-0.z-50 > div.relative.z-10 { position: fixed !important; left: 0 !important; right: 0 !important; bottom: 0 !important; margin: 0 auto !important; width: 100% !important; max-width: 28rem !important; max-height: 88vh !important; max-height: 88dvh !important; z-index: 9999 !important; transform: none !important; opacity: 1 !important; visibility: visible !important; display: flex !important; flex-direction: column !important; background-color: #ffffff !important; border-top-left-radius: 1.5rem !important; border-top-right-radius: 1.5rem !important; overflow: hidden !important; }',
-                                          '.fixed.inset-0.z-50 > div.relative.z-10 .overflow-y-auto, .miedower-sheet-panel .overflow-y-auto { min-height: 0 !important; -webkit-overflow-scrolling: touch !important; }'
+                                          '.fixed.inset-0.z-50:not([role="dialog"]) { z-index: 9995 !important; display: flex !important; align-items: flex-end !important; justify-content: center !important; }',
+                                          '.fixed.inset-0.z-50:not([role="dialog"]) > .fixed.inset-0 { background-color: rgba(0,0,0,0.58) !important; z-index: 9990 !important; opacity: 1 !important; }',
+                                          '.fixed.inset-0.z-50:not([role="dialog"]) > div.relative.z-10 { position: fixed !important; left: 0 !important; right: 0 !important; bottom: 0 !important; margin: 0 auto !important; width: 100% !important; max-width: 28rem !important; max-height: 88vh !important; z-index: 9999 !important; transform: none !important; opacity: 1 !important; visibility: visible !important; display: flex !important; flex-direction: column !important; background-color: #ffffff !important; border-top-left-radius: 1.5rem !important; border-top-right-radius: 1.5rem !important; overflow: hidden !important; }'
                                         ].join('\n');
                                         document.head.appendChild(style);
                                       }
