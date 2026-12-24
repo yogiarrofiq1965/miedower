@@ -69,3 +69,39 @@ Aplikasi pemesanan makanan mandiri (*self-ordering*) mobile-first berbasis QR Me
      `https://DOMAIN-VERCEL-ANDA.vercel.app/api/webhooks/xendit`
    - Klik **Test and Save** untuk memastikan endpoint mengembalikan respons HTTP 200.
 5. Kini setiap pembayaran QRIS Sandbox (termasuk via tombol *Simulasi Bayar* di halaman status pesanan) akan otomatis memanggil webhook dan memperbarui status pesanan pelanggan secara realtime via Supabase Realtime.
+
+
+---
+
+## Aplikasi Android (Capacitor + Native QR Scanner)
+
+Aplikasi web **Mie Dower** ini sudah dilengkapi integrasi **Capacitor** dan scanner QR native (`@capacitor-mlkit/barcode-scanning`) serta penanganan tombol Back fisik Android (`@capacitor/app`).
+
+### 1. Generate Project Android
+Pastikan `CAPACITOR_SERVER_URL` di `capacitor.config.ts` sudah mengarah ke URL Vercel Anda, lalu jalankan:
+```bash
+npx cap add android
+npx cap sync android
+```
+
+### 2. Konfigurasi `android/app/src/main/AndroidManifest.xml`
+Tambahkan izin kamera dan internet berikut di dalam `<manifest>`:
+```xml
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-feature android:name="android.hardware.camera" android:required="false" />
+```
+Dan tambahkan metadata Google ML Kit di dalam `<application>` jika diperlukan oleh `@capacitor-mlkit/barcode-scanning`:
+```xml
+<meta-data
+    android:name="com.google.mlkit.vision.DEPENDENCIES"
+    android:value="barcode_ui" />
+```
+
+### 3. Build APK di Android Studio
+1. Buka project Android di Android Studio:
+   ```bash
+   npx cap open android
+   ```
+2. Tunggu **Gradle Sync** selesai.
+3. Hubungkan HP Android (aktifkan *USB Debugging*) lalu klik **Run** untuk testing, atau pilih **Build -> Build Bundle(s) / APK(s) -> Build APK(s)** untuk menghasilkan file `.apk` siap instal.

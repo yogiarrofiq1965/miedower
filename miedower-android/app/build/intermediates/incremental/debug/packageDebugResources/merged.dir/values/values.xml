@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_cream">#FAF8F5</color>
+    <color name="brand_dark">#18181B</color>
+    <color name="brand_orange">#EA580C</color>
+    <color name="brand_red">#D92D20</color>
+    <color name="brand_red_dark">#B42318</color>
+    <string name="app_name">Mie Dower</string>
+    <style name="Theme.MieDower" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/brand_cream</item>
+        <item name="android:statusBarColor">@color/brand_cream</item>
+        <item name="android:navigationBarColor">@color/brand_cream</item>
+    </style>
+    <style name="Theme.MieDower.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/brand_red</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_miedower_splash</item>
+        <item name="postSplashScreenTheme">@style/Theme.MieDower</item>
+    </style>
+</resources>

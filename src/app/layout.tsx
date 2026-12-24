@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { OrderProvider } from "@/context/OrderContext";
+import { AndroidBackHandler } from "@/components/capacitor/AndroidBackHandler";
 
 const plusJakarta = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta",
@@ -39,7 +40,10 @@ export default function RootLayout({
       className={`${plusJakarta.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
       <body className="min-h-full bg-[#FAF8F5] text-zinc-900">
-        <OrderProvider>{children}</OrderProvider>
+        <OrderProvider>
+          <AndroidBackHandler />
+          {children}
+        </OrderProvider>
       </body>
     </html>
   );

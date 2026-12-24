@@ -1,0 +1,9 @@
+com.miedower.app-pngs-0 D:\apk2\miedower-android\app\build\generated\res\pngs\release
+com.miedower.app-updated_navigation_xml-1 D:\apk2\miedower-android\app\build\generated\updated_navigation_xml\release
+com.miedower.app-packageReleaseResources-2 D:\apk2\miedower-android\app\build\intermediates\incremental\release\packageReleaseResources\merged.dir
+com.miedower.app-packageReleaseResources-3 D:\apk2\miedower-android\app\build\intermediates\incremental\release\packageReleaseResources\stripped.dir
+com.miedower.app-merged-not-compiled-resources-4 D:\apk2\miedower-android\app\build\intermediates\merged-not-compiled-resources\release
+com.miedower.app-release-5 D:\apk2\miedower-android\app\build\intermediates\merged_res\release\mergeReleaseResources
+com.miedower.app-main-6 D:\apk2\miedower-android\app\src\main\res
+com.miedower.app-release-7 D:\apk2\miedower-android\app\src\release\res
+gradleHome-0 C:\Users\LENOVO\.gradle

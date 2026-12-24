@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 import { useOrder } from "@/context/OrderContext";
 import { calculateTaxAndTotal, formatRupiah } from "@/lib/format";
+import { saveRecentOrder } from "@/lib/recent-orders";
 import { TableLockScreen } from "@/components/customer/TableLockScreen";
 import { PaymentMethod } from "@/types/database";
 
@@ -153,6 +154,13 @@ export default function CheckoutPage() {
         return;
       }
 
+      saveRecentOrder({
+        order_code: data.order.order_code,
+        outlet_name: tableSession.outlet_name,
+        table_number: tableSession.table_number,
+        total_amount: data.order.total_amount,
+        created_at: data.order.created_at,
+      });
       clearCart();
       router.push(`/order-status/${data.order.order_code}`);
     } catch {

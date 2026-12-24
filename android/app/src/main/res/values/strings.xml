@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Mie Dower</string>
+    <string name="title_activity_main">Mie Dower</string>
+    <string name="package_name">com.miedower.app</string>
+    <string name="custom_url_scheme">com.miedower.app</string>
+</resources>

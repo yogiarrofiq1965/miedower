@@ -1,0 +1,645 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:2:1-56:12
+INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:2:1-56:12
+INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:2:1-56:12
+INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:2:1-56:12
+MERGED from [androidx.camera:camera-video:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\735cc6e2e167480c00cbb579ba33806c\transformed\camera-video-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2-pipe:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\27867ab3cc509b8e4b06705318ca33e6\transformed\camera-camera2-pipe-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-common:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\21ec127291ff66bc1268dc1330147ce6\transformed\camera-common-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\5d3107d9434928b8e68b8ffd176f1fa0\transformed\camera-lifecycle-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9ccc5f45908bd09f6f06a3a9d799fd53\transformed\camera-core-1.7.0\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-view:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\96426e55e0f07402fb53b265b571230d\transformed\camera-view-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-splashscreen:1.2.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c66a974155969ddc7cea16f00a37e7c\transformed\core-splashscreen-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c86dab283aad88a20ee0454667986681\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:barcode-scanning:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ad0c850c03b6a96354702d503cbdb965\transformed\barcode-scanning-17.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1359502f91908d95212599776d3a010a\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c2f7ae53ec6cb24f2f232d6b2c07a39a\transformed\barcode-scanning-common-17.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9b97f09677ffe3f10819906a26aad864\transformed\vision-common-17.3.0\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:2:1-26:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\978b09808d3880e83380402ce4feafa4\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.3.2] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\6df6945346f00d16c2fd8284329f91ff\transformed\material3-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ddefad70430ded3469ca95949be37f39\transformed\material\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\59a5e85c3311605224a84d05654f081f\transformed\animation-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\d2a5fa40d7c975114a224e92fd9bba3a\transformed\material-ripple\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\2942d6fe19a08b544ada1789256abcd0\transformed\animation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\4795391d47bfac2ce1329effb28649ad\transformed\foundation-layout\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\39f762efd764abe511e3712b26267c46\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1f55d3abb756e10079f2e17fda37943c\transformed\ui-tooling-data\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\baadb82f5e1cef712f07b67d7fa32b09\transformed\ui-unit\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1be264adacefd9c4c1df5378ecb76e28\transformed\ui-geometry\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c2005db737be84545cde8598d8b667bf\transformed\ui-util\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\5cf356cce062f6b15248590b26f92c49\transformed\ui-text\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\faad493f5fd8e289274b78f6889b6480\transformed\ui-tooling-preview\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\636b5b7943399715e27d81d03f592889\transformed\ui-tooling\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c0ea4b879d92d75cca9a569e09d852b1\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\d623b9a6656d9b901234ce64e8e354b6\transformed\material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ec565028b4a8a0ee059b066f13bf7d9b\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9363818b825040c9b9fa5ca28d36d1e2\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\a232e2e46fa565d2fa3b745463ed201e\transformed\activity-ktx-1.11.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ad1a4853191977af54b4f3f46f1241ba\transformed\play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\85c31ce3f99c108bc9ece9d5fe5a16fc\transformed\vision-interfaces-16.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c72a02cff85a9fc5b758cce3200e12b6\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\53c52eda8797d1024accc61836be2784\transformed\play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\263032a01a8d977dd3ddaf244ce0e339\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c2a8c69247fb2b88b3783bf73ec6eb76\transformed\activity-1.11.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3f16daabbd7dae2219ef390d88acc3c6\transformed\activity-compose-1.11.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera.viewfinder:viewfinder-core:1.5.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\edbf75a9bf22053f20a698d7655f71b6\transformed\viewfinder-core-1.5.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\784df657356b9a0a370949c7b0f8fc8c\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e87b3cef404c0a7ae23892bdeae036bc\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c022b8fc563840a67b5607c44b58575f\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\4758587910935a62f5ae2301aeeb1765\transformed\graphics-path-1.0.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\681be4270c75da884edfb9275fdcfb9d\transformed\drawerlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1219af14f42cdfc54544fb630161f119\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\2698519000ac619dde0bbfd3ebba83c9\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\0947a24a99cb651ed9a9123f2fa62d2d\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8a8501449141f0388a1a352e5f1cc868\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\06fba3a1cf7fa62734450a7970be41dc\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b73c7337586bc9e6b9a3931856b56baa\transformed\runtime-annotation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\7e1a2141dad61cd00a714ac4b3214177\transformed\savedstate-ktx-1.3.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\73c32e9d28aada9bee92f58d9551abaa\transformed\savedstate-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c25ecf6984c802bc7ea8fcef3d1cf27\transformed\savedstate-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ea7441a1df9b96418447b485b530de92\transformed\runtime\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\612c04462ea61fbb310175658e844f9b\transformed\runtime-saveable\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\077dc466aef04728da86787df04acd91\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\38fc0e2ebdcb4a3c907ab1d2ef4ed5cb\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\0a82817ed9982b28ae2ad105fa72da0c\transformed\lifecycle-viewmodel-2.9.4\AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e978bec1f6f62eafd7bda45ce3f3e7e7\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\7341257325fe3fccff35eeb02d24c3a4\transformed\lifecycle-livedata-core-ktx-2.9.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1cddb08320e8dc9896cd6891af780808\transformed\lifecycle-runtime-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\f82e73597b0700bb1f1e810743292c42\transformed\lifecycle-viewmodel-ktx-2.9.4\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\132c6e3bba4b2103c2dc5139d66bddc7\transformed\lifecycle-livedata-core-2.9.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1f183d7d4aefb4d2913c53f76e846140\transformed\lifecycle-livedata-2.9.4\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b0574ab856453163b25ec6b3ba75a1f9\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3e5d12838d896e6dd276c3ef1597cd78\transformed\lifecycle-viewmodel-savedstate-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b58f9e123893e79210b26a937ea55af0\transformed\core-ktx-1.17.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.media3:media3-muxer:1.9.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\a478478e78981762b5065eb53566b67e\transformed\media3-muxer-1.9.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-container:1.9.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\0cf3cf256b2b762e712f4833ae912fef\transformed\media3-container-1.9.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-common:1.9.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1dc1a3583393532d56c4139bd6e54a36\transformed\media3-common-1.9.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b87fa894e7e848d0e6c60064a5f38c49\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-backported-fixes:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3b31a783c623a9deb67bf9ea33ad8d85\transformed\core-backported-fixes-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ac8b2ccc37bf2d881516c1bc1cc15fee\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c955c3b45178cebd0a2e3cdba35b972\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing-ktx:1.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3bcff52d2d696ebcef3b7979fa87b2a8\transformed\tracing-ktx-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing-android:1.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\825807d1d44da8bb21d18d18abe172dd\transformed\tracing\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.camera.featurecombinationquery:featurecombinationquery:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\abf951b69595e26bc80c2d992f03f221\transformed\featurecombinationquery-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.exifinterface:exifinterface:1.4.2] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\10d6e79e73bec677c100a09c8a9edad4\transformed\exifinterface-1.4.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\0e5d80e982cd81c7f850e615751847c3\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\a2c11615be6d25803e8c6c721c6d5915\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\d16b6b7b03fe759d8188cb55b38c2875\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:15:1-38:12
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e1cecd1eca3b0519d93b17cdefb29191\transformed\transport-api-2.2.1\AndroidManifest.xml:15:1-22:12
+MERGED from [com.google.firebase:firebase-components:16.1.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\49f9395160d258dfb914d3a0770671d3\transformed\firebase-components-16.1.0\AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\2fcf0108575156357172e4702694ab29\transformed\firebase-encoders-json-17.1.0\AndroidManifest.xml:15:1-23:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\23d3646c6900430e866300a427f4d5ed\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9fbd32ab6901a545d1bf63a4c14292e7\transformed\image-1.0.0-beta1\AndroidManifest.xml:2:1-9:12
+	package
+		INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:5:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:26:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:26:5-67
+	android:name
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:5:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:6:5-79
+MERGED from [androidx.media3:media3-common:1.9.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1dc1a3583393532d56c4139bd6e54a36\transformed\media3-common-1.9.0\AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-common:1.9.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1dc1a3583393532d56c4139bd6e54a36\transformed\media3-common-1.9.0\AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:6:22-76
+uses-permission#android.permission.CAMERA
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:7:5-65
+	android:name
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:7:22-62
+uses-feature#android.hardware.camera
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:10:5-12:36
+	android:required
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:12:9-33
+	android:name
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:11:9-47
+uses-feature#android.hardware.camera.flash
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:13:5-15:36
+	android:required
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:15:9-33
+	android:name
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:14:9-53
+application
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:17:5-55:19
+INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:17:5-55:19
+MERGED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9ccc5f45908bd09f6f06a3a9d799fd53\transformed\camera-core-1.7.0\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9ccc5f45908bd09f6f06a3a9d799fd53\transformed\camera-core-1.7.0\AndroidManifest.xml:23:5-34:19
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1359502f91908d95212599776d3a010a\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1359502f91908d95212599776d3a010a\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9b97f09677ffe3f10819906a26aad864\transformed\vision-common-17.3.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9b97f09677ffe3f10819906a26aad864\transformed\vision-common-17.3.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:8:5-24:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\636b5b7943399715e27d81d03f592889\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\636b5b7943399715e27d81d03f592889\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ad1a4853191977af54b4f3f46f1241ba\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ad1a4853191977af54b4f3f46f1241ba\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c72a02cff85a9fc5b758cce3200e12b6\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c72a02cff85a9fc5b758cce3200e12b6\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\53c52eda8797d1024accc61836be2784\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\53c52eda8797d1024accc61836be2784\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\077dc466aef04728da86787df04acd91\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\077dc466aef04728da86787df04acd91\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c955c3b45178cebd0a2e3cdba35b972\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c955c3b45178cebd0a2e3cdba35b972\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\d16b6b7b03fe759d8188cb55b38c2875\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\d16b6b7b03fe759d8188cb55b38c2875\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9fbd32ab6901a545d1bf63a4c14292e7\transformed\image-1.0.0-beta1\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9fbd32ab6901a545d1bf63a4c14292e7\transformed\image-1.0.0-beta1\AndroidManifest.xml:7:5-20
+	android:extractNativeLibs
+		INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:22:9-35
+	android:label
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:20:9-41
+	android:roundIcon
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:21:9-54
+	android:icon
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:19:9-43
+	android:allowBackup
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:18:9-36
+	android:theme
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:23:9-53
+	android:usesCleartextTraffic
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:24:9-45
+meta-data#com.google.mlkit.vision.DEPENDENCIES
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:26:9-28:39
+	android:value
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:27:13-64
+activity#com.miedower.app.MainActivity
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:30:9-53:20
+	android:launchMode
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:34:13-44
+	android:exported
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:33:13-36
+	android:configChanges
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:32:13-87
+	android:theme
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:35:13-57
+	android:name
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:31:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:38:13-41:29
+action#android.intent.action.MAIN
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:39:17-69
+	android:name
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:39:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:40:17-77
+	android:name
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:40:27-74
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:miedower.vercel.app+data:pathPrefix:/order+data:scheme:https
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:44:13-52:29
+	android:autoVerify
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:44:28-54
+action#android.intent.action.VIEW
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:45:17-69
+	android:name
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:45:25-66
+category#android.intent.category.DEFAULT
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:46:17-76
+	android:name
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:46:27-73
+category#android.intent.category.BROWSABLE
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:47:17-78
+	android:name
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:47:27-75
+data
+ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:48:17-51:51
+	android:host
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:50:21-55
+	android:scheme
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:49:21-43
+	android:pathPrefix
+		ADDED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml:51:21-48
+uses-sdk
+INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml
+INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml
+MERGED from [androidx.camera:camera-video:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\735cc6e2e167480c00cbb579ba33806c\transformed\camera-video-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\735cc6e2e167480c00cbb579ba33806c\transformed\camera-video-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2-pipe:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\27867ab3cc509b8e4b06705318ca33e6\transformed\camera-camera2-pipe-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2-pipe:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\27867ab3cc509b8e4b06705318ca33e6\transformed\camera-camera2-pipe-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-common:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\21ec127291ff66bc1268dc1330147ce6\transformed\camera-common-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-common:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\21ec127291ff66bc1268dc1330147ce6\transformed\camera-common-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\5d3107d9434928b8e68b8ffd176f1fa0\transformed\camera-lifecycle-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\5d3107d9434928b8e68b8ffd176f1fa0\transformed\camera-lifecycle-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9ccc5f45908bd09f6f06a3a9d799fd53\transformed\camera-core-1.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9ccc5f45908bd09f6f06a3a9d799fd53\transformed\camera-core-1.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-view:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\96426e55e0f07402fb53b265b571230d\transformed\camera-view-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\96426e55e0f07402fb53b265b571230d\transformed\camera-view-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-splashscreen:1.2.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c66a974155969ddc7cea16f00a37e7c\transformed\core-splashscreen-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-splashscreen:1.2.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c66a974155969ddc7cea16f00a37e7c\transformed\core-splashscreen-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c86dab283aad88a20ee0454667986681\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c86dab283aad88a20ee0454667986681\transformed\appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:barcode-scanning:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ad0c850c03b6a96354702d503cbdb965\transformed\barcode-scanning-17.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:barcode-scanning:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ad0c850c03b6a96354702d503cbdb965\transformed\barcode-scanning-17.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1359502f91908d95212599776d3a010a\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1359502f91908d95212599776d3a010a\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c2f7ae53ec6cb24f2f232d6b2c07a39a\transformed\barcode-scanning-common-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c2f7ae53ec6cb24f2f232d6b2c07a39a\transformed\barcode-scanning-common-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9b97f09677ffe3f10819906a26aad864\transformed\vision-common-17.3.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9b97f09677ffe3f10819906a26aad864\transformed\vision-common-17.3.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:6:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\978b09808d3880e83380402ce4feafa4\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\978b09808d3880e83380402ce4feafa4\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\6df6945346f00d16c2fd8284329f91ff\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.3.2] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\6df6945346f00d16c2fd8284329f91ff\transformed\material3-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ddefad70430ded3469ca95949be37f39\transformed\material\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ddefad70430ded3469ca95949be37f39\transformed\material\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\59a5e85c3311605224a84d05654f081f\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\59a5e85c3311605224a84d05654f081f\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\d2a5fa40d7c975114a224e92fd9bba3a\transformed\material-ripple\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\d2a5fa40d7c975114a224e92fd9bba3a\transformed\material-ripple\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\2942d6fe19a08b544ada1789256abcd0\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\2942d6fe19a08b544ada1789256abcd0\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\4795391d47bfac2ce1329effb28649ad\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\4795391d47bfac2ce1329effb28649ad\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\39f762efd764abe511e3712b26267c46\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\39f762efd764abe511e3712b26267c46\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1f55d3abb756e10079f2e17fda37943c\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1f55d3abb756e10079f2e17fda37943c\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\baadb82f5e1cef712f07b67d7fa32b09\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\baadb82f5e1cef712f07b67d7fa32b09\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1be264adacefd9c4c1df5378ecb76e28\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1be264adacefd9c4c1df5378ecb76e28\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c2005db737be84545cde8598d8b667bf\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c2005db737be84545cde8598d8b667bf\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\5cf356cce062f6b15248590b26f92c49\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\5cf356cce062f6b15248590b26f92c49\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\faad493f5fd8e289274b78f6889b6480\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\faad493f5fd8e289274b78f6889b6480\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\636b5b7943399715e27d81d03f592889\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\636b5b7943399715e27d81d03f592889\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c0ea4b879d92d75cca9a569e09d852b1\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c0ea4b879d92d75cca9a569e09d852b1\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\d623b9a6656d9b901234ce64e8e354b6\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\d623b9a6656d9b901234ce64e8e354b6\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ec565028b4a8a0ee059b066f13bf7d9b\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ec565028b4a8a0ee059b066f13bf7d9b\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9363818b825040c9b9fa5ca28d36d1e2\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9363818b825040c9b9fa5ca28d36d1e2\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\a232e2e46fa565d2fa3b745463ed201e\transformed\activity-ktx-1.11.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\a232e2e46fa565d2fa3b745463ed201e\transformed\activity-ktx-1.11.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ad1a4853191977af54b4f3f46f1241ba\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ad1a4853191977af54b4f3f46f1241ba\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\85c31ce3f99c108bc9ece9d5fe5a16fc\transformed\vision-interfaces-16.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\85c31ce3f99c108bc9ece9d5fe5a16fc\transformed\vision-interfaces-16.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c72a02cff85a9fc5b758cce3200e12b6\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c72a02cff85a9fc5b758cce3200e12b6\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\53c52eda8797d1024accc61836be2784\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\53c52eda8797d1024accc61836be2784\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\263032a01a8d977dd3ddaf244ce0e339\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\263032a01a8d977dd3ddaf244ce0e339\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c2a8c69247fb2b88b3783bf73ec6eb76\transformed\activity-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c2a8c69247fb2b88b3783bf73ec6eb76\transformed\activity-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3f16daabbd7dae2219ef390d88acc3c6\transformed\activity-compose-1.11.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3f16daabbd7dae2219ef390d88acc3c6\transformed\activity-compose-1.11.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera.viewfinder:viewfinder-core:1.5.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\edbf75a9bf22053f20a698d7655f71b6\transformed\viewfinder-core-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera.viewfinder:viewfinder-core:1.5.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\edbf75a9bf22053f20a698d7655f71b6\transformed\viewfinder-core-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\784df657356b9a0a370949c7b0f8fc8c\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\784df657356b9a0a370949c7b0f8fc8c\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e87b3cef404c0a7ae23892bdeae036bc\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e87b3cef404c0a7ae23892bdeae036bc\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c022b8fc563840a67b5607c44b58575f\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\c022b8fc563840a67b5607c44b58575f\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\4758587910935a62f5ae2301aeeb1765\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.0.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\4758587910935a62f5ae2301aeeb1765\transformed\graphics-path-1.0.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\681be4270c75da884edfb9275fdcfb9d\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\681be4270c75da884edfb9275fdcfb9d\transformed\drawerlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1219af14f42cdfc54544fb630161f119\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1219af14f42cdfc54544fb630161f119\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\2698519000ac619dde0bbfd3ebba83c9\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\2698519000ac619dde0bbfd3ebba83c9\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\0947a24a99cb651ed9a9123f2fa62d2d\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\0947a24a99cb651ed9a9123f2fa62d2d\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8a8501449141f0388a1a352e5f1cc868\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8a8501449141f0388a1a352e5f1cc868\transformed\emoji2-views-helper-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\06fba3a1cf7fa62734450a7970be41dc\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\06fba3a1cf7fa62734450a7970be41dc\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b73c7337586bc9e6b9a3931856b56baa\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b73c7337586bc9e6b9a3931856b56baa\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\7e1a2141dad61cd00a714ac4b3214177\transformed\savedstate-ktx-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\7e1a2141dad61cd00a714ac4b3214177\transformed\savedstate-ktx-1.3.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\73c32e9d28aada9bee92f58d9551abaa\transformed\savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\73c32e9d28aada9bee92f58d9551abaa\transformed\savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c25ecf6984c802bc7ea8fcef3d1cf27\transformed\savedstate-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c25ecf6984c802bc7ea8fcef3d1cf27\transformed\savedstate-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ea7441a1df9b96418447b485b530de92\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ea7441a1df9b96418447b485b530de92\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\612c04462ea61fbb310175658e844f9b\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\612c04462ea61fbb310175658e844f9b\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\077dc466aef04728da86787df04acd91\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\077dc466aef04728da86787df04acd91\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\38fc0e2ebdcb4a3c907ab1d2ef4ed5cb\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\38fc0e2ebdcb4a3c907ab1d2ef4ed5cb\transformed\lifecycle-runtime-compose-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\0a82817ed9982b28ae2ad105fa72da0c\transformed\lifecycle-viewmodel-2.9.4\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\0a82817ed9982b28ae2ad105fa72da0c\transformed\lifecycle-viewmodel-2.9.4\AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e978bec1f6f62eafd7bda45ce3f3e7e7\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e978bec1f6f62eafd7bda45ce3f3e7e7\transformed\lifecycle-viewmodel-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\7341257325fe3fccff35eeb02d24c3a4\transformed\lifecycle-livedata-core-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\7341257325fe3fccff35eeb02d24c3a4\transformed\lifecycle-livedata-core-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1cddb08320e8dc9896cd6891af780808\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1cddb08320e8dc9896cd6891af780808\transformed\lifecycle-runtime-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\f82e73597b0700bb1f1e810743292c42\transformed\lifecycle-viewmodel-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\f82e73597b0700bb1f1e810743292c42\transformed\lifecycle-viewmodel-ktx-2.9.4\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\132c6e3bba4b2103c2dc5139d66bddc7\transformed\lifecycle-livedata-core-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\132c6e3bba4b2103c2dc5139d66bddc7\transformed\lifecycle-livedata-core-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1f183d7d4aefb4d2913c53f76e846140\transformed\lifecycle-livedata-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1f183d7d4aefb4d2913c53f76e846140\transformed\lifecycle-livedata-2.9.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b0574ab856453163b25ec6b3ba75a1f9\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b0574ab856453163b25ec6b3ba75a1f9\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3e5d12838d896e6dd276c3ef1597cd78\transformed\lifecycle-viewmodel-savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3e5d12838d896e6dd276c3ef1597cd78\transformed\lifecycle-viewmodel-savedstate-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b58f9e123893e79210b26a937ea55af0\transformed\core-ktx-1.17.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b58f9e123893e79210b26a937ea55af0\transformed\core-ktx-1.17.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.media3:media3-muxer:1.9.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\a478478e78981762b5065eb53566b67e\transformed\media3-muxer-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-muxer:1.9.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\a478478e78981762b5065eb53566b67e\transformed\media3-muxer-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.9.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\0cf3cf256b2b762e712f4833ae912fef\transformed\media3-container-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.9.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\0cf3cf256b2b762e712f4833ae912fef\transformed\media3-container-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.9.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1dc1a3583393532d56c4139bd6e54a36\transformed\media3-common-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.9.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1dc1a3583393532d56c4139bd6e54a36\transformed\media3-common-1.9.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b87fa894e7e848d0e6c60064a5f38c49\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b87fa894e7e848d0e6c60064a5f38c49\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-backported-fixes:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3b31a783c623a9deb67bf9ea33ad8d85\transformed\core-backported-fixes-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-backported-fixes:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3b31a783c623a9deb67bf9ea33ad8d85\transformed\core-backported-fixes-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ac8b2ccc37bf2d881516c1bc1cc15fee\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ac8b2ccc37bf2d881516c1bc1cc15fee\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c955c3b45178cebd0a2e3cdba35b972\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c955c3b45178cebd0a2e3cdba35b972\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing-ktx:1.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3bcff52d2d696ebcef3b7979fa87b2a8\transformed\tracing-ktx-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3bcff52d2d696ebcef3b7979fa87b2a8\transformed\tracing-ktx-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-android:1.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\825807d1d44da8bb21d18d18abe172dd\transformed\tracing\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-android:1.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\825807d1d44da8bb21d18d18abe172dd\transformed\tracing\AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera.featurecombinationquery:featurecombinationquery:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\abf951b69595e26bc80c2d992f03f221\transformed\featurecombinationquery-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera.featurecombinationquery:featurecombinationquery:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\abf951b69595e26bc80c2d992f03f221\transformed\featurecombinationquery-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.4.2] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\10d6e79e73bec677c100a09c8a9edad4\transformed\exifinterface-1.4.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.4.2] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\10d6e79e73bec677c100a09c8a9edad4\transformed\exifinterface-1.4.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\0e5d80e982cd81c7f850e615751847c3\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\0e5d80e982cd81c7f850e615751847c3\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\a2c11615be6d25803e8c6c721c6d5915\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\a2c11615be6d25803e8c6c721c6d5915\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\d16b6b7b03fe759d8188cb55b38c2875\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\d16b6b7b03fe759d8188cb55b38c2875\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e1cecd1eca3b0519d93b17cdefb29191\transformed\transport-api-2.2.1\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e1cecd1eca3b0519d93b17cdefb29191\transformed\transport-api-2.2.1\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\49f9395160d258dfb914d3a0770671d3\transformed\firebase-components-16.1.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\49f9395160d258dfb914d3a0770671d3\transformed\firebase-components-16.1.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\2fcf0108575156357172e4702694ab29\transformed\firebase-encoders-json-17.1.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\2fcf0108575156357172e4702694ab29\transformed\firebase-encoders-json-17.1.0\AndroidManifest.xml:19:5-21:41
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\23d3646c6900430e866300a427f4d5ed\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\23d3646c6900430e866300a427f4d5ed\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9fbd32ab6901a545d1bf63a4c14292e7\transformed\image-1.0.0-beta1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9fbd32ab6901a545d1bf63a4c14292e7\transformed\image-1.0.0-beta1\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\apk2\miedower-android\app\src\main\AndroidManifest.xml
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9ccc5f45908bd09f6f06a3a9d799fd53\transformed\camera-core-1.7.0\AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9ccc5f45908bd09f6f06a3a9d799fd53\transformed\camera-core-1.7.0\AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.7.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\e65b98ef60af8140e2d8b519f6ac20f4\transformed\camera-camera2-1.7.0\AndroidManifest.xml:31:17-103
+service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService
+ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1359502f91908d95212599776d3a010a\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9b97f09677ffe3f10819906a26aad864\transformed\vision-common-17.3.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9b97f09677ffe3f10819906a26aad864\transformed\vision-common-17.3.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:15:9-23:19
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:15:9-23:19
+	android:exported
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1359502f91908d95212599776d3a010a\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:11:13-37
+	tools:targetApi
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:19:13-32
+	android:directBootAware
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:17:13-43
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1359502f91908d95212599776d3a010a\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:10:13-91
+meta-data#com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar
+ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1359502f91908d95212599776d3a010a\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1359502f91908d95212599776d3a010a\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1359502f91908d95212599776d3a010a\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:13:17-120
+meta-data#com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar
+ADDED from [com.google.mlkit:vision-common:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9b97f09677ffe3f10819906a26aad864\transformed\vision-common-17.3.0\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.mlkit:vision-common:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9b97f09677ffe3f10819906a26aad864\transformed\vision-common-17.3.0\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.mlkit:vision-common:17.3.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\9b97f09677ffe3f10819906a26aad864\transformed\vision-common-17.3.0\AndroidManifest.xml:13:17-124
+provider#com.google.mlkit.common.internal.MlKitInitProvider
+ADDED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:9:9-13:38
+	android:authorities
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:11:13-69
+	android:exported
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:12:13-37
+	android:initOrder
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:13:13-35
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:10:13-78
+meta-data#com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar
+ADDED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ee1d68fd930c5aa9263893136e27b806\transformed\common-18.11.0\AndroidManifest.xml:21:17-120
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\636b5b7943399715e27d81d03f592889\transformed\ui-tooling\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\636b5b7943399715e27d81d03f592889\transformed\ui-tooling\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.9.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\636b5b7943399715e27d81d03f592889\transformed\ui-tooling\AndroidManifest.xml:24:13-71
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ad1a4853191977af54b4f3f46f1241ba\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ad1a4853191977af54b4f3f46f1241ba\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ad1a4853191977af54b4f3f46f1241ba\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ad1a4853191977af54b4f3f46f1241ba\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\53c52eda8797d1024accc61836be2784\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\53c52eda8797d1024accc61836be2784\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\53c52eda8797d1024accc61836be2784\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\077dc466aef04728da86787df04acd91\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\077dc466aef04728da86787df04acd91\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c955c3b45178cebd0a2e3cdba35b972\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\8c955c3b45178cebd0a2e3cdba35b972\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\ca41f4777559cd07dba8fed486c7d01e\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:23:9-81
+permission#com.miedower.app.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
+uses-permission#com.miedower.app.debug.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\b7f5b5c7953bb8cac7b86b8598559d17\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\077dc466aef04728da86787df04acd91\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\077dc466aef04728da86787df04acd91\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.9.4] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\077dc466aef04728da86787df04acd91\transformed\lifecycle-process-2.9.4\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\1d57349ad69f35597ecb17aada3c726c\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:30:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:32:13-34:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:34:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\3766603bb363ee9e4360430eaf6a8316\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:33:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\LENOVO\.gradle\caches\9.8.2\transforms\42f52feed1e13fdd7019d10e49b7b070\transformed\transport-runtime-2.2.6\AndroidManifest.xml:33:13-132

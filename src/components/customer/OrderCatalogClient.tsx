@@ -7,6 +7,7 @@ import {
   Flame,
   MapPin,
   Plus,
+  QrCode,
   Search,
   ShoppingBag,
   Sparkles,
@@ -19,6 +20,7 @@ import { formatRupiah } from "@/lib/format";
 import { BrandLogo } from "@/components/BrandLogo";
 import { TableLockScreen } from "@/components/customer/TableLockScreen";
 import { MenuCustomizeSheet } from "@/components/customer/MenuCustomizeSheet";
+import { TableQrScannerModal } from "@/components/customer/TableQrScannerModal";
 
 interface OrderCatalogClientProps {
   verifiedSession: TableSession | null;
@@ -50,6 +52,7 @@ export function OrderCatalogClient({
   const [searchOpen, setSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedItem, setSelectedItem] = useState<MenuItem | null>(null);
+  const [scannerOpen, setScannerOpen] = useState(false);
 
   useEffect(() => {
     if (verifiedSession) {
@@ -121,10 +124,23 @@ export function OrderCatalogClient({
         <div className="px-4 pt-3 pb-2.5 flex items-center justify-between gap-2">
           <BrandLogo size="sm" subtitle={activeSession.outlet_name} />
 
-          <div className="flex items-center gap-2">
-            <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-red-50 border border-red-200 text-[#D92D20] text-xs font-extrabold">
-              Meja {paddedTable}
-            </span>
+          <div className="flex items-center gap-1.5">
+            <button
+              type="button"
+              onClick={() => setScannerOpen(true)}
+              title="Ganti Meja / Scan Ulang QR"
+              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-red-50 border border-red-200 text-[#D92D20] text-xs font-extrabold hover:bg-red-100 transition"
+            >
+              <span>Meja {paddedTable}</span>
+              <QrCode className="w-3.5 h-3.5 opacity-80" />
+            </button>
+            <button
+              type="button"
+              onClick={() => setScannerOpen(true)}
+              className="hidden sm:inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-zinc-100 hover:bg-zinc-200 text-zinc-700 text-[11px] font-bold transition"
+            >
+              Ganti Meja
+            </button>
             <button
               type="button"
               onClick={() => {
@@ -456,6 +472,12 @@ export function OrderCatalogClient({
         item={selectedItem}
         onClose={() => setSelectedItem(null)}
         onAddToCart={addToCart}
+      />
+
+      {/* In-App Table QR Rescan Modal */}
+      <TableQrScannerModal
+        open={scannerOpen}
+        onClose={() => setScannerOpen(false)}
       />
     </div>
   );
