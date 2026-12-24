@@ -124,8 +124,7 @@ function MenuCustomizeSheetBody({
 
       {/* Bottom Sheet Panel */}
       <div
-        className="miedower-sheet-panel relative z-[9999] w-full max-w-md bg-white rounded-t-3xl sm:rounded-3xl max-h-[88vh] flex flex-col overflow-hidden shadow-2xl"
-        style={{ transform: "translate3d(0, 0, 0)" }}
+        className="miedower-sheet-panel relative z-[9999] w-full max-w-md bg-white rounded-t-3xl sm:rounded-3xl flex flex-col overflow-hidden shadow-2xl"
       >
         {/* Drag handle indicator for mobile */}
         <div className="absolute top-2.5 inset-x-0 flex justify-center pointer-events-none z-10 sm:hidden">
@@ -161,7 +160,7 @@ function MenuCustomizeSheetBody({
         </div>
 
         {/* Scrollable Body */}
-        <div className="flex-1 overflow-y-auto overscroll-contain px-5 py-4 space-y-5">
+        <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain px-5 py-4 space-y-5">
           <div>
             <div className="flex items-start justify-between gap-3">
               <h2 className="text-lg font-extrabold text-zinc-900">

@@ -46,7 +46,8 @@
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
             android:exported="true"
             android:launchMode="singleTask"
-            android:theme="@style/Theme.MieDower.Splash" >
+            android:theme="@style/Theme.MieDower.Splash"
+            android:windowSoftInputMode="adjustResize" >
 
             <!-- Standard launcher -->
             <intent-filter>

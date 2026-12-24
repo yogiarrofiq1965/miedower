@@ -5,7 +5,9 @@ import android.content.Intent
 import android.graphics.Bitmap
 import android.net.Uri
 import android.net.http.SslError
+import android.util.Log
 import android.view.View
+import android.webkit.ConsoleMessage
 import android.webkit.CookieManager
 import android.webkit.SslErrorHandler
 import android.webkit.WebChromeClient
@@ -59,6 +61,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.viewinterop.AndroidView
+import com.miedower.app.BuildConfig
 import com.miedower.app.ui.theme.BrandBorder
 import com.miedower.app.ui.theme.BrandCream
 import com.miedower.app.ui.theme.BrandDark
@@ -187,6 +190,9 @@ fun OrderWebViewScreen(
             AndroidView(
                 factory = { ctx ->
                     WebView(ctx).apply {
+                        if (BuildConfig.DEBUG) {
+                            WebView.setWebContentsDebuggingEnabled(true)
+                        }
                         setLayerType(View.LAYER_TYPE_HARDWARE, null)
                         CookieManager.getInstance().setAcceptCookie(true)
                         CookieManager.getInstance().setAcceptThirdPartyCookies(this, false)
@@ -224,6 +230,16 @@ fun OrderWebViewScreen(
                                     isLoading = false
                                 }
                             }
+
+                            override fun onConsoleMessage(consoleMessage: ConsoleMessage?): Boolean {
+                                if (BuildConfig.DEBUG && consoleMessage != null) {
+                                    Log.d(
+                                        "MieDowerWebView",
+                                        "[${consoleMessage.messageLevel()}] ${consoleMessage.message()} (${consoleMessage.sourceId()}:${consoleMessage.lineNumber()})"
+                                    )
+                                }
+                                return super.onConsoleMessage(consoleMessage)
+                            }
                         }
 
                         webViewClient = object : WebViewClient() {
@@ -238,9 +254,8 @@ fun OrderWebViewScreen(
 
                             override fun onPageFinished(view: WebView?, url: String?) {
                                 isLoading = false
-                                // Compatibility fix for Android WebView backdrop-filter + Framer Motion transform bug
-                                // Ensures MenuCustomizeSheet renders visibly at the bottom above the dimmed backdrop
-                                // even on currently deployed pages before Vercel redeploy.
+                                // Compatibility fix for Android WebView backdrop-filter + transform compositing bugs
+                                // Keeps modal detail panel above the scrim, properly sized to viewport, and scrollable.
                                 view?.evaluateJavascript(
                                     """
                                     (function() {
@@ -249,9 +264,10 @@ fun OrderWebViewScreen(
                                         style.id = 'miedower-webview-modal-fix';
                                         style.textContent = [
                                           '[class*="backdrop-blur"] { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }',
-                                          '.fixed.inset-0[class*="backdrop-blur"], .fixed.inset-0[class*="bg-black/"] { background-color: rgba(0,0,0,0.58) !important; z-index: 9990 !important; opacity: 1 !important; }',
-                                          '.fixed.inset-0.z-50 { z-index: 9995 !important; align-items: flex-end !important; justify-content: center !important; display: flex !important; }',
-                                          '.fixed.inset-0.z-50 > div.relative.z-10, .fixed.inset-0.z-50 > div:not([class*="inset-0"]) { position: fixed !important; left: 0 !important; right: 0 !important; bottom: 0 !important; margin: 0 auto !important; max-width: 28rem !important; max-height: 88vh !important; width: 100% !important; z-index: 9999 !important; transform: translate3d(0,0,0) !important; opacity: 1 !important; visibility: visible !important; display: flex !important; flex-direction: column !important; background-color: #ffffff !important; }'
+                                          '.fixed.inset-0.z-50 { z-index: 9995 !important; display: flex !important; align-items: flex-end !important; justify-content: center !important; }',
+                                          '.fixed.inset-0.z-50 > .fixed.inset-0 { background-color: rgba(0,0,0,0.58) !important; z-index: 9990 !important; opacity: 1 !important; }',
+                                          '.fixed.inset-0.z-50 > div.relative.z-10 { position: fixed !important; left: 0 !important; right: 0 !important; bottom: 0 !important; margin: 0 auto !important; width: 100% !important; max-width: 28rem !important; max-height: 88vh !important; max-height: 88dvh !important; z-index: 9999 !important; transform: none !important; opacity: 1 !important; visibility: visible !important; display: flex !important; flex-direction: column !important; background-color: #ffffff !important; border-top-left-radius: 1.5rem !important; border-top-right-radius: 1.5rem !important; overflow: hidden !important; }',
+                                          '.fixed.inset-0.z-50 > div.relative.z-10 .overflow-y-auto, .miedower-sheet-panel .overflow-y-auto { min-height: 0 !important; -webkit-overflow-scrolling: touch !important; }'
                                         ].join('\n');
                                         document.head.appendChild(style);
                                       }

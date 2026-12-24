@@ -142,7 +142,7 @@ export function OrderCatalogClient({
   return (
     <div className="min-h-screen bg-[#FAF8F5] max-w-md mx-auto pb-28 shadow-sm relative">
       {/* Sticky Header + Category Navigation */}
-      <header className="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-zinc-200/80">
+      <header className="sticky top-0 z-30 bg-white border-b border-zinc-200/80">
         <div className="px-4 pt-3 pb-2.5 flex items-center justify-between gap-2">
           <BrandLogo size="sm" subtitle={activeSession.outlet_name} />
 
