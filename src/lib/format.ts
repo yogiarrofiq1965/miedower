@@ -1,4 +1,4 @@
-import { OrderStatus, PaymentStatus } from "@/types/database";
+import { AppPromo, OrderStatus, PaymentStatus } from "@/types/database";
 
 export const PB1_TAX_RATE = 0.1; // Pajak PB1 10%
 export const QRIS_EXPIRY_MINUTES = 15;
@@ -22,18 +22,68 @@ export function formatDateTimeID(iso: string): string {
   }).format(new Date(iso));
 }
 
-export function calculateTaxAndTotal(subtotal: number): {
+export function calculateTaxAndTotal(
+  subtotal: number,
+  discountAmount = 0
+): {
   subtotal: number;
+  discountAmount: number;
+  taxableSubtotal: number;
   tax: number;
   totalAmount: number;
 } {
   const cleanSubtotal = Math.max(0, Math.round(subtotal));
-  const tax = Math.round(cleanSubtotal * PB1_TAX_RATE);
+  const cleanDiscount = Math.min(
+    cleanSubtotal,
+    Math.max(0, Math.round(discountAmount))
+  );
+  const taxableSubtotal = Math.max(0, cleanSubtotal - cleanDiscount);
+  const tax = Math.round(taxableSubtotal * PB1_TAX_RATE);
   return {
     subtotal: cleanSubtotal,
+    discountAmount: cleanDiscount,
+    taxableSubtotal,
     tax,
-    totalAmount: cleanSubtotal + tax,
+    totalAmount: taxableSubtotal + tax,
   };
+}
+
+export function calculatePromoDiscount(
+  promo: Pick<
+    AppPromo,
+    "discount_type" | "discount_value" | "min_subtotal" | "max_discount"
+  >,
+  subtotal: number
+): number {
+  const cleanSubtotal = Math.max(0, Math.round(subtotal));
+  if (cleanSubtotal < (promo.min_subtotal || 0)) return 0;
+
+  let discount = 0;
+  if (promo.discount_type === "percentage") {
+    discount = Math.round(
+      cleanSubtotal * (Math.min(100, Math.max(0, promo.discount_value)) / 100)
+    );
+    if (promo.max_discount !== null && promo.max_discount > 0) {
+      discount = Math.min(discount, promo.max_discount);
+    }
+  } else {
+    discount = Math.max(0, Math.round(promo.discount_value));
+  }
+
+  return Math.min(cleanSubtotal, discount);
+}
+
+export function formatPromoBenefit(
+  promo: Pick<AppPromo, "discount_type" | "discount_value" | "max_discount">
+): string {
+  if (promo.discount_type === "percentage") {
+    const cap =
+      promo.max_discount && promo.max_discount > 0
+        ? ` (maks. ${formatRupiah(promo.max_discount)})`
+        : "";
+    return `Diskon ${promo.discount_value}%${cap}`;
+  }
+  return `Potongan ${formatRupiah(promo.discount_value)}`;
 }
 
 export function generateOrderCode(): string {

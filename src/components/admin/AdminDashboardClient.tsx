@@ -7,6 +7,7 @@ import {
   Bell,
   BellOff,
   ClipboardList,
+  Gift,
   LayoutDashboard,
   LogOut,
   QrCode,
@@ -27,8 +28,15 @@ import { OrdersRealtimeTab } from "@/components/admin/OrdersRealtimeTab";
 import { MenuManagementTab } from "@/components/admin/MenuManagementTab";
 import { TablesQrTab } from "@/components/admin/TablesQrTab";
 import { IncomeReportTab } from "@/components/admin/IncomeReportTab";
+import { AppPromoTab } from "@/components/admin/AppPromoTab";
 
-type AdminTab = "overview" | "orders" | "menu" | "tables" | "reports";
+type AdminTab =
+  | "overview"
+  | "orders"
+  | "menu"
+  | "tables"
+  | "promos"
+  | "reports";
 
 interface AdminDashboardClientProps {
   userEmail: string;
@@ -212,6 +220,7 @@ export function AdminDashboardClient({
     { id: "orders", label: "Pesanan Realtime", icon: ClipboardList },
     { id: "menu", label: "Menu & Stok", icon: UtensilsCrossed },
     { id: "tables", label: "Meja & QR", icon: QrCode },
+    { id: "promos", label: "Promo & Aplikasi", icon: Gift },
     { id: "reports", label: "Laporan Pendapatan", icon: BarChart3 },
   ];
 
@@ -389,6 +398,7 @@ export function AdminDashboardClient({
               onRefreshData={refreshAllData}
             />
           )}
+          {activeTab === "promos" && <AppPromoTab outlets={outlets} />}
           {activeTab === "reports" && (
             <IncomeReportTab orders={orders} outlets={outlets} />
           )}

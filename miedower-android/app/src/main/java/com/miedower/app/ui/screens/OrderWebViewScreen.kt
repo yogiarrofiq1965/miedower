@@ -207,6 +207,16 @@ fun OrderWebViewScreen(
                             userAgentString = "$userAgentString MieDowerAndroid/1.0"
                         }
 
+                        setDownloadListener { url, _, _, _, _ ->
+                            if (!url.isNullOrBlank()) {
+                                try {
+                                    ctx.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+                                } catch (_: Exception) {
+                                    // ignore if no handler available
+                                }
+                            }
+                        }
+
                         webChromeClient = object : WebChromeClient() {
                             override fun onProgressChanged(view: WebView?, newProgress: Int) {
                                 progress = newProgress
@@ -228,22 +238,23 @@ fun OrderWebViewScreen(
 
                             override fun onPageFinished(view: WebView?, url: String?) {
                                 isLoading = false
-                                // Compatibility fix for Android WebView backdrop-filter + transform modal bug
-                                // Ensures MenuCustomizeSheet renders visibly above the dimmed backdrop
-                                // even before the updated web bundle is redeployed to Vercel.
+                                // Compatibility fix for Android WebView backdrop-filter + Framer Motion transform bug
+                                // Ensures MenuCustomizeSheet renders visibly at the bottom above the dimmed backdrop
+                                // even on currently deployed pages before Vercel redeploy.
                                 view?.evaluateJavascript(
                                     """
                                     (function() {
-                                      if (document.getElementById('miedower-webview-modal-fix')) return;
-                                      var style = document.createElement('style');
-                                      style.id = 'miedower-webview-modal-fix';
-                                      style.textContent = [
-                                        '.fixed.inset-0[class*="backdrop-blur"] { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; background-color: rgba(0,0,0,0.58) !important; z-index: 9990 !important; }',
-                                        '.fixed.inset-0.z-50 { z-index: 9995 !important; }',
-                                        '.fixed.inset-0.z-50 > .relative.z-10 { z-index: 9999 !important; transform: translate3d(0,0,0) !important; opacity: 1 !important; visibility: visible !important; }',
-                                        '.fixed.inset-0 > div.relative.z-10 { z-index: 9999 !important; transform: translate3d(0,0,0) !important; opacity: 1 !important; visibility: visible !important; }'
-                                      ].join('\n');
-                                      document.head.appendChild(style);
+                                      if (!document.getElementById('miedower-webview-modal-fix')) {
+                                        var style = document.createElement('style');
+                                        style.id = 'miedower-webview-modal-fix';
+                                        style.textContent = [
+                                          '[class*="backdrop-blur"] { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }',
+                                          '.fixed.inset-0[class*="backdrop-blur"], .fixed.inset-0[class*="bg-black/"] { background-color: rgba(0,0,0,0.58) !important; z-index: 9990 !important; opacity: 1 !important; }',
+                                          '.fixed.inset-0.z-50 { z-index: 9995 !important; align-items: flex-end !important; justify-content: center !important; display: flex !important; }',
+                                          '.fixed.inset-0.z-50 > div.relative.z-10, .fixed.inset-0.z-50 > div:not([class*="inset-0"]) { position: fixed !important; left: 0 !important; right: 0 !important; bottom: 0 !important; margin: 0 auto !important; max-width: 28rem !important; max-height: 88vh !important; width: 100% !important; z-index: 9999 !important; transform: translate3d(0,0,0) !important; opacity: 1 !important; visibility: visible !important; display: flex !important; flex-direction: column !important; background-color: #ffffff !important; }'
+                                        ].join('\n');
+                                        document.head.appendChild(style);
+                                      }
                                     })();
                                     """.trimIndent(),
                                     null

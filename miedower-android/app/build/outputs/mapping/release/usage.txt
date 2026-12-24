@@ -12398,7 +12398,8 @@ androidx.compose.foundation.text.selection.TextSelectionColorsKt:
 androidx.compose.foundation.text.selection.TextSelectionDelegateKt
 androidx.compose.material.icons.Icons$AutoMirrored$Filled
 androidx.compose.material.icons.Icons$AutoMirrored$Outlined
-androidx.compose.material.icons.Icons$AutoMirrored$Rounded
+androidx.compose.material.icons.Icons$AutoMirrored$Rounded:
+    public static final int $stable
 androidx.compose.material.icons.Icons$AutoMirrored$Sharp
 androidx.compose.material.icons.Icons$AutoMirrored$TwoTone
 androidx.compose.material.icons.Icons$AutoMirrored
@@ -12710,9 +12711,7 @@ androidx.compose.material.icons.automirrored.rounded.AlignHorizontalRightKt
 androidx.compose.material.icons.automirrored.rounded.AltRouteKt
 androidx.compose.material.icons.automirrored.rounded.AnnouncementKt
 androidx.compose.material.icons.automirrored.rounded.ArrowBackIosKt
-androidx.compose.material.icons.automirrored.rounded.ArrowBackKt
 androidx.compose.material.icons.automirrored.rounded.ArrowForwardIosKt
-androidx.compose.material.icons.automirrored.rounded.ArrowForwardKt
 androidx.compose.material.icons.automirrored.rounded.ArrowLeftKt
 androidx.compose.material.icons.automirrored.rounded.ArrowRightAltKt
 androidx.compose.material.icons.automirrored.rounded.ArrowRightKt
@@ -12759,7 +12758,6 @@ androidx.compose.material.icons.automirrored.rounded.ForwardToInboxKt
 androidx.compose.material.icons.automirrored.rounded.GradingKt
 androidx.compose.material.icons.automirrored.rounded.HelpCenterKt
 androidx.compose.material.icons.automirrored.rounded.HelpKt
-androidx.compose.material.icons.automirrored.rounded.HelpOutlineKt
 androidx.compose.material.icons.automirrored.rounded.InputKt
 androidx.compose.material.icons.automirrored.rounded.InsertCommentKt
 androidx.compose.material.icons.automirrored.rounded.InsertDriveFileKt
@@ -17504,8 +17502,7 @@ androidx.compose.material.icons.rounded.ArchiveKt
 androidx.compose.material.icons.rounded.AreaChartKt
 androidx.compose.material.icons.rounded.ArrowBackIosKt
 androidx.compose.material.icons.rounded.ArrowBackIosNewKt
-androidx.compose.material.icons.rounded.ArrowBackKt:
-    public static synthetic void getArrowBack$annotations(androidx.compose.material.icons.Icons$Rounded)
+androidx.compose.material.icons.rounded.ArrowBackKt
 androidx.compose.material.icons.rounded.ArrowCircleDownKt
 androidx.compose.material.icons.rounded.ArrowCircleLeftKt
 androidx.compose.material.icons.rounded.ArrowCircleRightKt
@@ -17515,8 +17512,7 @@ androidx.compose.material.icons.rounded.ArrowDropDownCircleKt
 androidx.compose.material.icons.rounded.ArrowDropDownKt
 androidx.compose.material.icons.rounded.ArrowDropUpKt
 androidx.compose.material.icons.rounded.ArrowForwardIosKt
-androidx.compose.material.icons.rounded.ArrowForwardKt:
-    public static synthetic void getArrowForward$annotations(androidx.compose.material.icons.Icons$Rounded)
+androidx.compose.material.icons.rounded.ArrowForwardKt
 androidx.compose.material.icons.rounded.ArrowLeftKt
 androidx.compose.material.icons.rounded.ArrowOutwardKt
 androidx.compose.material.icons.rounded.ArrowRightAltKt
@@ -18261,8 +18257,7 @@ androidx.compose.material.icons.rounded.HeatPumpKt
 androidx.compose.material.icons.rounded.HeightKt
 androidx.compose.material.icons.rounded.HelpCenterKt
 androidx.compose.material.icons.rounded.HelpKt
-androidx.compose.material.icons.rounded.HelpOutlineKt:
-    public static synthetic void getHelpOutline$annotations(androidx.compose.material.icons.Icons$Rounded)
+androidx.compose.material.icons.rounded.HelpOutlineKt
 androidx.compose.material.icons.rounded.HevcKt
 androidx.compose.material.icons.rounded.HexagonKt
 androidx.compose.material.icons.rounded.HideImageKt
@@ -61247,10 +61242,13 @@ androidx.compose.foundation.text.selection.TextSelectionColors:
     static void <clinit>()
 androidx.compose.foundation.text.selection.TextSelectionColorsKt:
     public static final long DefaultSelectionColor
+androidx.compose.material.icons.Icons$AutoMirrored$Rounded
 androidx.compose.material.icons.Icons$Rounded
-androidx.compose.material.icons.rounded.ArrowBackKt:
+androidx.compose.material.icons.automirrored.rounded.ArrowBackKt:
     static void <clinit>()
-androidx.compose.material.icons.rounded.ArrowForwardKt:
+androidx.compose.material.icons.automirrored.rounded.ArrowForwardKt:
+    static void <clinit>()
+androidx.compose.material.icons.automirrored.rounded.HelpOutlineKt:
     static void <clinit>()
 androidx.compose.material.icons.rounded.CameraAltKt:
     static void <clinit>()
@@ -61261,8 +61259,6 @@ androidx.compose.material.icons.rounded.ErrorOutlineKt:
 androidx.compose.material.icons.rounded.FlashOffKt:
     static void <clinit>()
 androidx.compose.material.icons.rounded.FlashOnKt:
-    static void <clinit>()
-androidx.compose.material.icons.rounded.HelpOutlineKt:
     static void <clinit>()
 androidx.compose.material.icons.rounded.HomeKt:
     static void <clinit>()
@@ -61495,6 +61491,7 @@ androidx.compose.material3.DividerDefaults
 androidx.compose.material3.DividerKt$HorizontalDivider$1$1:
     public final void invoke$10()
 androidx.compose.material3.DividerKt$HorizontalDivider$2:
+    public final synthetic boolean $$changed
     public final synthetic int $$default
     public final void invoke$2()
 androidx.compose.material3.IconButtonColors:
@@ -61535,7 +61532,7 @@ androidx.compose.material3.ProgressIndicatorDefaults
 androidx.compose.material3.ProgressIndicatorKt$CircularProgressIndicator$5$1:
     public final void invoke$10()
 androidx.compose.material3.ProgressIndicatorKt$CircularProgressIndicator$6:
-    public final synthetic byte $$changed
+    public final synthetic boolean $$changed
     public final synthetic int $$default
     public final void invoke$2()
 androidx.compose.material3.ProgressIndicatorKt$CircularProgressIndicator$endAngle$1
@@ -63726,7 +63723,6 @@ androidx.compose.ui.graphics.vector.ImageVector$Builder$GroupParams:
     public float translationX
     public float translationY
 androidx.compose.ui.graphics.vector.ImageVector$Builder:
-    public final boolean autoMirror
     public final float defaultHeight
     public final float defaultWidth
     public final int tintBlendMode
@@ -63742,7 +63738,6 @@ androidx.compose.ui.graphics.vector.ImageVector$Companion:
     public static int generateImageVectorId$ui_release()
 androidx.compose.ui.graphics.vector.ImageVector:
     public static final androidx.compose.ui.graphics.vector.ImageVector$Companion Companion
-    public final boolean autoMirror
     public final float defaultHeight
     public final float defaultWidth
     public final int tintBlendMode

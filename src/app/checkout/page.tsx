@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useForm } from "react-hook-form";
@@ -10,6 +10,7 @@ import {
   ArrowLeft,
   Banknote,
   CheckCircle2,
+  Gift,
   Loader2,
   MapPin,
   Minus,
@@ -20,10 +21,16 @@ import {
   User,
 } from "lucide-react";
 import { useOrder } from "@/context/OrderContext";
-import { calculateTaxAndTotal, formatRupiah } from "@/lib/format";
+import {
+  calculatePromoDiscount,
+  calculateTaxAndTotal,
+  formatPromoBenefit,
+  formatRupiah,
+} from "@/lib/format";
+import { isMieDowerAndroidApp } from "@/lib/app-detect";
 import { saveRecentOrder } from "@/lib/recent-orders";
 import { TableLockScreen } from "@/components/customer/TableLockScreen";
-import { PaymentMethod } from "@/types/database";
+import { AppPromo, PaymentMethod } from "@/types/database";
 
 const checkoutSchema = z.object({
   customer_name: z
@@ -63,6 +70,54 @@ export default function CheckoutPage() {
 
   const [submitError, setSubmitError] = useState<string | null>(null);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [availablePromos, setAvailablePromos] = useState<AppPromo[]>([]);
+  const [selectedPromoCode, setSelectedPromoCode] = useState<string | null>(null);
+  const [isAppUser, setIsAppUser] = useState(false);
+
+  useEffect(() => {
+    const insideApp = isMieDowerAndroidApp();
+    if (!tableSession?.outlet_id) return;
+
+    fetch(`/api/app-config?outlet_id=${encodeURIComponent(tableSession.outlet_id)}`)
+      .then((res) => res.json())
+      .then((data: { promos?: AppPromo[] }) => {
+        setIsAppUser(insideApp);
+        const usable = (data.promos ?? []).filter(
+          (p) => p.is_active && (!p.app_only || insideApp)
+        );
+        setAvailablePromos(usable);
+        // Auto-apply the best eligible promo if none chosen yet
+        if (usable.length > 0 && insideApp) {
+          let bestCode: string | null = null;
+          let bestDiscount = 0;
+          for (const p of usable) {
+            const d = calculatePromoDiscount(p, cartSubtotal);
+            if (d > bestDiscount) {
+              bestDiscount = d;
+              bestCode = p.code;
+            }
+          }
+          if (bestCode) setSelectedPromoCode(bestCode);
+        }
+      })
+      .catch(() => {
+        // ignore promo fetch failures
+      });
+  }, [tableSession?.outlet_id, cartSubtotal]);
+
+  const appliedPromo = useMemo(() => {
+    if (!selectedPromoCode) return null;
+    return (
+      availablePromos.find(
+        (p) => p.code.toUpperCase() === selectedPromoCode.toUpperCase()
+      ) ?? null
+    );
+  }, [availablePromos, selectedPromoCode]);
+
+  const discountAmount = useMemo(() => {
+    if (!appliedPromo) return 0;
+    return calculatePromoDiscount(appliedPromo, cartSubtotal);
+  }, [appliedPromo, cartSubtotal]);
 
   const {
     register,
@@ -117,7 +172,10 @@ export default function CheckoutPage() {
     );
   }
 
-  const { subtotal, tax, totalAmount } = calculateTaxAndTotal(cartSubtotal);
+  const { subtotal, tax, totalAmount } = calculateTaxAndTotal(
+    cartSubtotal,
+    discountAmount
+  );
   const paddedTable = String(tableSession.table_number).padStart(2, "0");
 
   const onSubmit = async (values: CheckoutFormValues) => {
@@ -137,6 +195,7 @@ export default function CheckoutPage() {
           customer_email: values.customer_email,
           order_mode: orderMode,
           payment_method: values.payment_method,
+          promo_code: discountAmount > 0 ? appliedPromo?.code ?? null : null,
           items: cart.map((item) => ({
             menu_item_id: item.menu_item_id,
             quantity: item.quantity,
@@ -291,6 +350,12 @@ export default function CheckoutPage() {
                 {formatRupiah(subtotal)}
               </span>
             </div>
+            {discountAmount > 0 && appliedPromo && (
+              <div className="flex justify-between text-emerald-700 font-bold">
+                <span>Diskon Promo ({appliedPromo.code})</span>
+                <span className="font-mono">-{formatRupiah(discountAmount)}</span>
+              </div>
+            )}
             <div className="flex justify-between text-zinc-600">
               <span>Pajak PB1 (10%)</span>
               <span className="font-mono font-semibold">{formatRupiah(tax)}</span>
@@ -303,6 +368,76 @@ export default function CheckoutPage() {
             </div>
           </div>
         </section>
+
+        {/* Promo Aplikasi & Outlet */}
+        {availablePromos.length > 0 && (
+          <section className="bg-white rounded-2xl p-4 border border-zinc-200/80 shadow-xs space-y-2.5">
+            <div className="flex items-center justify-between">
+              <div className="flex items-center gap-2">
+                <Gift className="w-4 h-4 text-[#D92D20]" />
+                <h2 className="text-sm font-extrabold text-zinc-900">
+                  {isAppUser ? "Promo Khusus Aplikasi" : "Promo Tersedia"}
+                </h2>
+              </div>
+              {selectedPromoCode && (
+                <button
+                  type="button"
+                  onClick={() => setSelectedPromoCode(null)}
+                  className="text-[11px] font-bold text-zinc-500 hover:text-zinc-900"
+                >
+                  Lepas Promo
+                </button>
+              )}
+            </div>
+
+            <div className="space-y-2">
+              {availablePromos.map((promo) => {
+                const eligible = subtotal >= (promo.min_subtotal || 0);
+                const selected =
+                  selectedPromoCode?.toUpperCase() === promo.code.toUpperCase();
+                return (
+                  <button
+                    key={promo.id}
+                    type="button"
+                    disabled={!eligible}
+                    onClick={() =>
+                      setSelectedPromoCode(selected ? null : promo.code)
+                    }
+                    className={`w-full text-left rounded-xl border p-3 transition ${
+                      selected
+                        ? "border-emerald-500 bg-emerald-50 ring-1 ring-emerald-500"
+                        : eligible
+                        ? "border-zinc-200 bg-zinc-50 hover:border-[#D92D20]/40"
+                        : "border-zinc-100 bg-zinc-50 opacity-60 cursor-not-allowed"
+                    }`}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-xs font-extrabold text-zinc-900">
+                        {promo.title}
+                      </span>
+                      <span className="px-2 py-0.5 rounded bg-red-50 text-[#D92D20] text-[10px] font-mono font-extrabold">
+                        {promo.code}
+                      </span>
+                    </div>
+                    <p className="text-[11px] text-zinc-600 mt-0.5">
+                      {formatPromoBenefit(promo)}
+                      {promo.min_subtotal > 0
+                        ? ` • Min. belanja ${formatRupiah(promo.min_subtotal)}`
+                        : ""}
+                    </p>
+                    {!eligible && (
+                      <p className="text-[10px] font-bold text-amber-700 mt-1">
+                        Tambah{" "}
+                        {formatRupiah((promo.min_subtotal || 0) - subtotal)} lagi
+                        untuk memakai promo ini.
+                      </p>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </section>
+        )}
 
         {/* Data Pemesan */}
         <section className="bg-white rounded-2xl p-4 border border-zinc-200/80 shadow-xs space-y-3.5">

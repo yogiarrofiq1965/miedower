@@ -89,6 +89,8 @@ export interface Order {
   payment_status: PaymentStatus;
   order_status: OrderStatus;
   subtotal: number;
+  discount_amount?: number;
+  promo_code?: string | null;
   tax: number;
   total_amount: number;
   xendit_external_id: string | null;
@@ -121,4 +123,33 @@ export interface CartItem {
   spice_level: number | null;
   selected_addons: SelectedAddon[];
   notes: string;
+}
+
+export type PromoDiscountType = "percentage" | "fixed";
+
+export interface AppPromo {
+  id: string;
+  outlet_id: string | null;
+  code: string;
+  title: string;
+  description: string;
+  discount_type: PromoDiscountType;
+  discount_value: number;
+  min_subtotal: number;
+  max_discount: number | null;
+  app_only: boolean;
+  is_active: boolean;
+  start_date: string | null;
+  end_date: string | null;
+  created_at?: string;
+  updated_at?: string;
+}
+
+export interface AppSettings {
+  id: number;
+  apk_download_url: string;
+  app_banner_enabled: boolean;
+  app_banner_title: string;
+  app_banner_subtitle: string;
+  updated_at?: string;
 }

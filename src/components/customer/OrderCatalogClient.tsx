@@ -5,6 +5,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import {
   Flame,
+  Gift,
   MapPin,
   Plus,
   QrCode,
@@ -14,9 +15,10 @@ import {
   Utensils,
   X,
 } from "lucide-react";
-import { Category, MenuItem, TableSession } from "@/types/database";
+import { AppPromo, Category, MenuItem, TableSession } from "@/types/database";
 import { useOrder } from "@/context/OrderContext";
-import { formatRupiah } from "@/lib/format";
+import { formatPromoBenefit, formatRupiah } from "@/lib/format";
+import { isMieDowerAndroidApp } from "@/lib/app-detect";
 import { BrandLogo } from "@/components/BrandLogo";
 import { TableLockScreen } from "@/components/customer/TableLockScreen";
 import { MenuCustomizeSheet } from "@/components/customer/MenuCustomizeSheet";
@@ -53,6 +55,8 @@ export function OrderCatalogClient({
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedItem, setSelectedItem] = useState<MenuItem | null>(null);
   const [scannerOpen, setScannerOpen] = useState(false);
+  const [isAppUser, setIsAppUser] = useState(false);
+  const [appPromos, setAppPromos] = useState<AppPromo[]>([]);
 
   useEffect(() => {
     if (verifiedSession) {
@@ -61,6 +65,24 @@ export function OrderCatalogClient({
   }, [verifiedSession, setTableSession]);
 
   const activeSession = verifiedSession ?? tableSession;
+
+  useEffect(() => {
+    const insideApp = isMieDowerAndroidApp();
+    if (!activeSession?.outlet_id) return;
+
+    fetch(`/api/app-config?outlet_id=${encodeURIComponent(activeSession.outlet_id)}`)
+      .then((res) => res.json())
+      .then((data: { promos?: AppPromo[] }) => {
+        setIsAppUser(insideApp);
+        const list = (data.promos ?? []).filter(
+          (p) => p.is_active && (!p.app_only || insideApp)
+        );
+        setAppPromos(list);
+      })
+      .catch(() => {
+        // ignore promo fetch failures
+      });
+  }, [activeSession?.outlet_id]);
 
   const filteredItems = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -276,6 +298,36 @@ export function OrderCatalogClient({
           </div>
         )}
 
+        {/* Active App-Exclusive / Outlet Promo Banner */}
+        {!searchQuery && appPromos.length > 0 && (
+          <div className="rounded-2xl bg-amber-50 border border-amber-200 p-3.5 flex items-start gap-3">
+            <div className="w-9 h-9 rounded-xl bg-amber-400 text-zinc-950 flex items-center justify-center shrink-0">
+              <Gift className="w-5 h-5" />
+            </div>
+            <div className="flex-1 min-w-0">
+              <div className="flex items-center gap-1.5 flex-wrap">
+                <span className="text-[10px] font-extrabold uppercase tracking-wider px-1.5 py-0.5 rounded bg-amber-200 text-amber-900">
+                  {appPromos[0].app_only && isAppUser
+                    ? "Promo Khusus Aplikasi"
+                    : "Promo Aktif"}
+                </span>
+                <span className="text-[10px] font-mono font-extrabold text-[#D92D20]">
+                  {appPromos[0].code}
+                </span>
+              </div>
+              <p className="text-xs font-extrabold text-zinc-900 mt-1">
+                {appPromos[0].title}
+              </p>
+              <p className="text-[11px] text-amber-900/80 mt-0.5 leading-snug">
+                {formatPromoBenefit(appPromos[0])}
+                {appPromos[0].min_subtotal > 0
+                  ? ` • Min. belanja ${formatRupiah(appPromos[0].min_subtotal)}`
+                  : ""}
+              </p>
+            </div>
+          </div>
+        )}
+
         {/* Popular Highlights */}
         {!searchQuery && popularItems.length > 0 && (
           <section>
@@ -428,44 +480,37 @@ export function OrderCatalogClient({
         )}
       </main>
 
-      {/* Floating Cart Bar */}
-      <AnimatePresence>
-        {cartCount > 0 && (
-          <motion.div
-            initial={{ y: 80, opacity: 0 }}
-            animate={{ y: 0, opacity: 1 }}
-            exit={{ y: 80, opacity: 0 }}
-            className="fixed bottom-4 inset-x-0 z-40 max-w-md mx-auto px-4"
+      {/* Floating Cart Bar (pure CSS animation for Android WebView reliability) */}
+      {cartCount > 0 && (
+        <div className="miedower-sheet-panel fixed bottom-4 inset-x-0 z-40 max-w-md mx-auto px-4">
+          <Link
+            href="/checkout"
+            className="w-full bg-[#18181B] hover:bg-zinc-800 text-white rounded-2xl p-3.5 shadow-xl flex items-center justify-between transition active:scale-[0.99]"
           >
-            <Link
-              href="/checkout"
-              className="w-full bg-[#18181B] hover:bg-zinc-800 text-white rounded-2xl p-3.5 shadow-xl flex items-center justify-between transition active:scale-[0.99]"
-            >
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-[#D92D20] flex items-center justify-center relative">
-                  <ShoppingBag className="w-5 h-5 text-white" />
-                  <span className="absolute -top-1.5 -right-1.5 min-w-5 h-5 px-1 rounded-full bg-amber-400 text-zinc-950 text-[10px] font-extrabold flex items-center justify-center">
-                    {cartCount}
-                  </span>
-                </div>
-                <div>
-                  <p className="text-[11px] text-zinc-300 font-medium">
-                    {cartCount} item dipilih &bull;{" "}
-                    {orderMode === "dinein" ? "Dine-In" : "Takeaway"}
-                  </p>
-                  <p className="text-sm font-extrabold font-mono">
-                    {formatRupiah(cartSubtotal)}
-                  </p>
-                </div>
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-xl bg-[#D92D20] flex items-center justify-center relative">
+                <ShoppingBag className="w-5 h-5 text-white" />
+                <span className="absolute -top-1.5 -right-1.5 min-w-5 h-5 px-1 rounded-full bg-amber-400 text-zinc-950 text-[10px] font-extrabold flex items-center justify-center">
+                  {cartCount}
+                </span>
               </div>
+              <div>
+                <p className="text-[11px] text-zinc-300 font-medium">
+                  {cartCount} item dipilih &bull;{" "}
+                  {orderMode === "dinein" ? "Dine-In" : "Takeaway"}
+                </p>
+                <p className="text-sm font-extrabold font-mono">
+                  {formatRupiah(cartSubtotal)}
+                </p>
+              </div>
+            </div>
 
-              <span className="px-4 py-2 rounded-xl bg-[#D92D20] text-white text-xs font-extrabold">
-                Lihat Pesanan
-              </span>
-            </Link>
-          </motion.div>
-        )}
-      </AnimatePresence>
+            <span className="px-4 py-2 rounded-xl bg-[#D92D20] text-white text-xs font-extrabold">
+              Lihat Pesanan
+            </span>
+          </Link>
+        </div>
+      )}
 
       {/* Customization Bottom Sheet */}
       <MenuCustomizeSheet

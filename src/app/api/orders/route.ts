@@ -1,8 +1,13 @@
 import { NextRequest, NextResponse } from "next/server";
 import { z } from "zod";
 import { createAdminClient } from "@/lib/supabase/server";
-import { calculateTaxAndTotal, generateOrderCode } from "@/lib/format";
-import { SelectedAddon } from "@/types/database";
+import {
+  calculatePromoDiscount,
+  calculateTaxAndTotal,
+  generateOrderCode,
+} from "@/lib/format";
+import { MIEDOWER_APP_UA_TOKEN } from "@/lib/app-detect";
+import { AppPromo, SelectedAddon } from "@/types/database";
 
 const createOrderSchema = z.object({
   outlet_id: z.string().uuid(),
@@ -16,6 +21,7 @@ const createOrderSchema = z.object({
   customer_email: z.string().trim().email("Format email tidak valid"),
   order_mode: z.enum(["dinein", "takeaway"]).default("dinein"),
   payment_method: z.enum(["qris_online", "cashier"]),
+  promo_code: z.string().trim().max(40).nullable().optional(),
   items: z
     .array(
       z.object({
@@ -173,33 +179,91 @@ export async function POST(request: NextRequest) {
       });
     }
 
-    const { tax, totalAmount } = calculateTaxAndTotal(subtotal);
+    // 3b. Validate optional promo code server-side
+    const userAgent = request.headers.get("user-agent") || "";
+    const isFromAndroidApp = userAgent.includes(MIEDOWER_APP_UA_TOKEN);
+    let appliedPromoCode: string | null = null;
+    let discountAmount = 0;
+
+    if (data.promo_code) {
+      const cleanCode = data.promo_code.trim().toUpperCase();
+      const { data: promoRows, error: promoErr } = await supabase
+        .from("app_promos")
+        .select("*")
+        .eq("is_active", true);
+
+      if (!promoErr && promoRows) {
+        const nowMs = Date.now();
+        const matchedPromo = (promoRows as AppPromo[]).find((p) => {
+          if (p.code.toUpperCase() !== cleanCode) return false;
+          if (p.outlet_id && p.outlet_id !== outlet.id) return false;
+          if (p.app_only && !isFromAndroidApp) return false;
+          if (p.start_date && new Date(p.start_date).getTime() > nowMs) {
+            return false;
+          }
+          if (p.end_date && new Date(p.end_date).getTime() < nowMs) {
+            return false;
+          }
+          return true;
+        });
+
+        if (matchedPromo) {
+          const computed = calculatePromoDiscount(matchedPromo, subtotal);
+          if (computed > 0) {
+            discountAmount = computed;
+            appliedPromoCode = matchedPromo.code.toUpperCase();
+          }
+        }
+      }
+    }
+
+    const { tax, totalAmount } = calculateTaxAndTotal(subtotal, discountAmount);
     const orderCode = generateOrderCode();
     const initialOrderStatus =
       data.payment_method === "qris_online"
         ? "pending_payment"
         : "waiting_cashier";
 
-    // 4. Insert Order
-    const { data: createdOrder, error: orderError } = await supabase
+    // 4. Insert Order (with safe fallback if promo columns are not yet migrated)
+    const baseOrderInsert = {
+      order_code: orderCode,
+      outlet_id: outlet.id,
+      table_number: table.table_number,
+      customer_name: data.customer_name,
+      customer_phone: data.customer_phone,
+      customer_email: data.customer_email,
+      order_mode: data.order_mode,
+      payment_method: data.payment_method,
+      payment_status: "unpaid" as const,
+      order_status: initialOrderStatus,
+      subtotal,
+      tax,
+      total_amount: totalAmount,
+    };
+
+    let { data: createdOrder, error: orderError } = await supabase
       .from("orders")
       .insert({
-        order_code: orderCode,
-        outlet_id: outlet.id,
-        table_number: table.table_number,
-        customer_name: data.customer_name,
-        customer_phone: data.customer_phone,
-        customer_email: data.customer_email,
-        order_mode: data.order_mode,
-        payment_method: data.payment_method,
-        payment_status: "unpaid",
-        order_status: initialOrderStatus,
-        subtotal,
-        tax,
-        total_amount: totalAmount,
+        ...baseOrderInsert,
+        promo_code: appliedPromoCode,
+        discount_amount: discountAmount,
       })
       .select()
       .single();
+
+    if (
+      orderError &&
+      (orderError.message.includes("promo_code") ||
+        orderError.message.includes("discount_amount"))
+    ) {
+      const retry = await supabase
+        .from("orders")
+        .insert(baseOrderInsert)
+        .select()
+        .single();
+      createdOrder = retry.data;
+      orderError = retry.error;
+    }
 
     if (orderError || !createdOrder) {
       console.error("Insert order error:", orderError);

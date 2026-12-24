@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { OrderProvider } from "@/context/OrderContext";
 import { AndroidBackHandler } from "@/components/capacitor/AndroidBackHandler";
+import { AppDownloadBanner } from "@/components/customer/AppDownloadBanner";
 
 const plusJakarta = Plus_Jakarta_Sans({
   variable: "--font-plus-jakarta",
@@ -43,6 +44,7 @@ export default function RootLayout({
         <OrderProvider>
           <AndroidBackHandler />
           {children}
+          <AppDownloadBanner />
         </OrderProvider>
       </body>
     </html>
